@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebFlow | CI/CD</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #080d1c, #201747);
+    color: #eef2ff;
+    min-height: 100vh;
+}
+nav {
+    padding: 25px 8%;
+    border-bottom: 1px solid #ffffff20;
+    display: flex;
+    justify-content: space-between;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 25px;
+    text-align: center;
+}
+h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    color: #c4b5fd;
+    animation: appear 1s ease;
+}
+p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+.status {
+    display: inline-block;
+    border: 1px solid #4ade80;
+    border-radius: 30px;
+    padding: 10px 20px;
+    color: #4ade80;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 55px;
+}
+.card {
+    background: #ffffff09;
+    border: 1px solid #ffffff20;
+    padding: 30px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 15px 40px #8b5cf630;
+}
+.number {
+    font-size: 35px;
+    color: #a78bfa;
+}
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    border-top: 1px solid #ffffff20;
+}
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+<nav>
+    <span class="logo">WebFlow.</span>
+    <span>Development & Automation</span>
+</nav>
+<main>
+    <div class="status">● System online</div>
+    <h1>Автоматизація без меж</h1>
+    <p>Платформа автоматичного збирання та тестування вебпроєктів.</p>
+    <p>Версія 1.1</p>
+    <section class="cards">
+        <div class="card">
+            <span class="number">01</span>
+            <h2>Git</h2>
+            <p>Збереження коду та контроль змін.</p>
+        </div>
+        <div class="card">
+            <span class="number">02</span>
+            <h2>Jenkins</h2>
+            <p>Автоматичне збирання та перевірка проєкту.</p>
+        </div>
+        <div class="card">
+            <span class="number">03</span>
+            <h2>Docker</h2>
+            <p>Контейнеризація та запуск вебсайту.</p>
+        </div>
+    </section>
+</main>
+<footer>WebFlow © 2026 | CI/CD Project</footer>
+</body>
+</html>
